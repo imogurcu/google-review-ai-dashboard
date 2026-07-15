@@ -1,18 +1,21 @@
 # ⭐ Google Review AI Dashboard
 
-AI-powered dashboard that analyzes Google Maps reviews and generates business insights.
+An AI-powered dashboard that analyzes Google Maps reviews and generates business insights using Google Gemini.
 
-## Features
+## 🚀 Features
 
 - 📊 Review Statistics
-- 🤖 AI Business Report
-- 📈 Monthly Review Trends
 - ⭐ Rating Distribution
-- 💡 AI Recommendations
-- 📢 Marketing Suggestions
-- 📄 PDF Report
+- 📈 Monthly Review Trends
+- 🤖 AI Business Report
+- 💪 Strengths & Weaknesses Analysis
+- 💡 AI Action Plan
+- 📢 Marketing Recommendations
+- 📄 Sample Business Report (PDF)
 
-## Technologies
+---
+
+## 🛠️ Tech Stack
 
 - Python
 - Pandas
@@ -20,30 +23,81 @@ AI-powered dashboard that analyzes Google Maps reviews and generates business in
 - Plotly
 - Google Gemini API
 
-## Installation
+---
+
+## 📁 Project Structure
+
+```text
+.
+├── dashboard.py
+├── statistics.py
+├── business_report.py
+├── comments.json
+├── statistics.json
+├── business_report.json
+├── requirements.txt
+├── examples/
+│   └── Google Review AI Dashboard.pdf
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/KULLANICI_ADIN/sentiment_analyzer.git
+git clone https://github.com/imogurcu/google-review-ai-dashboard.git
+cd google-review-ai-dashboard
+```
 
-cd sentiment_analyzer
+Install dependencies:
 
+```bash
 pip install -r requirements.txt
 ```
 
-## Run
+Run the dashboard:
 
 ```bash
 streamlit run dashboard.py
 ```
 
-## Example Report
+---
 
-See:
+## 📄 Sample Report
+
+A sample AI-generated business report is available in:
 
 ```
 examples/Google Review AI Dashboard.pdf
 ```
 
-## Dashboard
+---
 
-Generate an AI-powered dashboard from Google Reviews.
+## 📈 Dashboard Overview
+
+The dashboard includes:
+
+- ⭐ Average Rating
+- 💬 Total Reviews
+- 📊 Rating Distribution
+- 📈 Monthly Review Trends
+- 💚 Strengths
+- 🔴 Weaknesses
+- 🤖 AI Recommendations
+- 📢 Marketing Ideas
+- 📋 Executive Summary
+
+---
+
+## 📌 Future Improvements
+
+- Google Maps review scraping with Playwright
+- Automatic PDF export
+- AI-generated reply suggestions
+- Review filtering
+- Word Cloud visualization
+- Topic clustering
+- Multi-language support
