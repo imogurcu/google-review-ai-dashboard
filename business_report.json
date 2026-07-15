@@ -1,0 +1,43 @@
+{
+    "overall_score": 4.64,
+    "strengths": [
+        "Eşsiz ve huzurlu doğal atmosfer (mandalina ve portakal ağaçları altında, yeşillikler içinde ferah bahçe)",
+        "Yeni işletmecilerin (Evrim Hanım, Mehmet Bey ve Kenan Bey) sunduğu olağanüstü sıcak, samimi ve aile ortamı hissi veren misafirperverlik",
+        "El açması börekler (özellikle balkabaklı ve otlu), Çakallı menemeni, ev yapımı özel reçeller (karpuz kabuğu, kabak vb.) ve pişi gibi yüksek kaliteli imza lezzetler",
+        "Çocuklu aileler için çocuk oyun parkının bulunması ve evcil hayvan/sokak hayvanı dostu bir yaklaşım sergilenmesi",
+        "Bodrum-Yalıkavak piyasasına göre sunulan porsiyon miktarı ve kalitesine oranla fiyat-performans dengesinin (genel olarak) takdir edilmesi"
+    ],
+    "weaknesses": [
+        "Yazılı/basılı menü eksikliği ve fiyatların sipariş öncesinde şeffaf bir şekilde müşteriye sunulmaması",
+        "Hesap ödeme esnasında detaylı adisyon/fiş verilmemesi, hesabın müşteriye sözlü ve yüksek sesle iletilmesi",
+        "Yüksek sezonda ve hafta sonu yoğunluklarında servis hızının düşmesi, siparişlerin (yumurta, su, patates vb.) unutulması veya gecikmeli gelmesi",
+        "Özel otopark alanının bulunmaması ve yol kenarı parklanmalarda yoğun günlerde sorun yaşanması",
+        "Kahvaltı içeriğine dahil olan ürünler ile ekstra ücrete tabi olan ürünlerin (kuymak, menemen vb.) sipariş anında müşteriye net olarak belirtilmemesi"
+    ],
+    "top_positive_topics": [
+        "Doğal ve Huzurlu Bahçe Atmosferi",
+        "Samimi Aile İşletmesi ve Güler Yüzlü Hizmet",
+        "İmza Lezzetler (Çakallı Menemeni, El Açması Börekler, Pişi ve Ev Yapımı Reçeller)",
+        "Çocuk Oyun Alanı ve Evcil Hayvan Dostu Olması"
+    ],
+    "top_negative_topics": [
+        "Fiyat Şeffaflığı ve Menü Eksikliği",
+        "Adisyonsuz/Sözlü Hesap Sunumu",
+        "Yoğun Saatlerde Yaşanan Servis Gecikmeleri ve Unutulan Siparişler",
+        "Otopark Sıkıntısı"
+    ],
+    "customer_profile": "Yalıkavak bölgesinde tatil yapan yerli ve yabancı turistler, özellikle çocuklu aileler, doğayla iç içe otantik bir Ege/Bodrum kahvaltısı arayan gurme lezzet meraklıları, samimi ve ev sıcaklığında hizmet talep eden orta ve üst-orta gelir grubuna mensup misafirler.",
+    "action_plan": [
+        "Acilen hem Türkçe hem İngilizce dillerinde, fiyatların net yazıldığı basılı ve QR kodlu menü sistemine geçilmeli; nelerin fiks kahvaltıya dahil olduğu, nelerin ekstra olduğu belirtilmelidir.",
+        "Sözlü hesap bildirme uygulaması tamamen sonlandırılmalı; her masaya siparişlerini kalem kalem gösteren şık bir adisyon kabı içerisinde detaylı hesap fişi sunulmalıdır.",
+        "Hafta sonu ve sezon yoğunlukları için servis personeline bölge/istasyon yönetimi eğitimi verilmeli, siparişlerin mutfaktan çıkışını ve masaya ulaşmasını takip edecek basit bir dijital veya fişli sipariş takip sistemi kurulmalıdır.",
+        "Çocuk parkının yakınındaki masalar ile sessizlik arayan çiftlerin masaları, bahçe peyzajı kullanılarak stratejik olarak birbirinden ayrılmalı, böylece gürültü şikayetleri minimuma indirilmelidir.",
+        "Otopark sorununu hafifletmek amacıyla yol kenarı park düzenlemesi yapılmalı, gerekirse yoğun saatler için bir personel park yönlendirmesi yapmak üzere görevlendirilmelidir."
+    ],
+    "marketing_ideas": [
+        "Instagram ve TikTok platformlarında 'Mandalina Ağaçları Altında Gizli Kahvaltı Bahçesi' temalı, Evrim Hanım'ın el yapımı reçel hazırlıklarını ve el açması börek süreçlerini içeren estetik 'reels' videoları paylaşmak.",
+        "Yabancı turist trafiğini artırmak amacıyla TripAdvisor ve Google Maps platformlarında 'Authentic Turkish Garden Breakfast in Yalikavak' başlığı altında İngilizce ve Almanca hedeflemeli yerel reklam kampanyaları yürütmek.",
+        "Kış sezonunda 'Soba Başında Kuzine Keyfi ve Kahvaltı' konseptini öne çıkaran, yerel Bodrum halkına ve hafta sonu kaçamakçılarına yönelik özel kış kahvaltısı tanıtımları yapmak."
+    ],
+    "management_summary": "İşletme, özellikle yeni yönetim geçişinin ardından (Evrim Hanım ve Mehmet Bey dönemi) müşteri memnuniyetini hızla yükselterek 4.64 gibi oldukça başarılı bir puan ortalaması yakalamıştır. Doğal mandalina bahçesi konsepti, çocuk oyun alanı ve başta el açması börekler ile Çakallı menemeni olmak üzere imza lezzetler işletmenin en güçlü rekabet avantajlarıdır. Ancak kurumsallıktan uzak hesap sunumu (adisyon verilmemesi), menü/fiyat şeffafsızlığı ve yoğun saatlerdeki servis aksamaları işletmenin prestijini tehdit eden temel operasyonel risklerdir. Bu aksaklıkların acilen düzeltilmesi durumunda, işletme Yalıkavak bölgesinin en popüler ve sadık müşteri kitlesine sahip kahvaltı markası haline gelecektir."
+}
